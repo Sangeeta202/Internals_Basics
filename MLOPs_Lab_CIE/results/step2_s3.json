@@ -1,0 +1,12 @@
+{
+    "image_name": "soundforge-predictor",
+    "image_tag": "v1",
+    "base_image": "python:3.12-slim",
+    "test_input": {
+        "track_count": 16,
+        "sample_rate_khz": 99.0,
+        "dynamic_range_db": 11.0,
+        "is_mastered": 0
+    },
+    "prediction": 39.89400000000003
+}

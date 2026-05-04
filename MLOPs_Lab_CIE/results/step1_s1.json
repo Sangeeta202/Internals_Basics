@@ -1,0 +1,18 @@
+{
+    "experiment_name": "soundforge-mix-quality-score",
+    "models": [
+        {
+            "name": "Ridge",
+            "mae": 11.900960574604394,
+            "rmse": 13.15161562877121
+        },
+        {
+            "name": "RandomForest",
+            "mae": 9.467560000000006,
+            "rmse": 10.603981191797734
+        }
+    ],
+    "best_model": "RandomForest",
+    "best_metric_name": "rmse",
+    "best_metric_value": 10.603981191797734
+}

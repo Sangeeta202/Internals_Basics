@@ -1,0 +1,16 @@
+{
+  "health_endpoint": "/status",
+  "predict_endpoint": "/predict",
+  "port": 8000,
+  "health_response": {
+    "status": "healthy",
+    "model_loaded": true
+  },
+  "test_input": {
+    "track_count": 16,
+    "sample_rate_khz": 99,
+    "dynamic_range_db": 11.0,
+    "is_mastered": 0
+  },
+  "prediction": 39.89400000000003
+}
